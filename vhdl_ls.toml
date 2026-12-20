@@ -1,0 +1,14 @@
+# Nastaveni pro kontrolu VHDL ve VS Code (rozsireni VHDL LS).
+# Rika editoru, ktere soubory patri do knihovny "work".
+# Na ModelSim ani Quartus nema vliv.
+
+[libraries]
+work_lib.files = [
+    'rtl/*.vhd',
+    'sim_models/*.vhd',
+    'tb/*.vhd',
+]
+
+[lint]
+# Nehlasit nepouzite porty a generiky (PIX_FREQ, address, inclk0 jsou tu zamerne)
+unused = false

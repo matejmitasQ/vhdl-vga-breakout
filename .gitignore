@@ -1,0 +1,41 @@
+# --- Quartus II: generovane soubory ---
+db/
+incremental_db/
+greybox_tmp/
+output_files/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.sof
+*.pof
+PLLJ_PLLSPE_INFO.txt
+c5_pin_model_dump.txt
+
+# --- ModelSim: knihovna, logy, waveformy ---
+work/
+transcript
+*.wlf
+*.cr.mti
+*.vstf
+wlft*
+modelsim.ini
+
+# --- vystupy simulace (snimek obrazovky) ---
+*.ppm
+
+# --- Word docasne soubory ---
+~$*
+
+# --- OS / editor ---
+Thumbs.db
+desktop.ini
+.vscode/
+
+# --- dokumentace: do repa jen vysledne PDF ---
+dokumentace/*
+!dokumentace/Mitas_breakout_VHDL.pdf
